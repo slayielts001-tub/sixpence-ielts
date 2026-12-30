@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" fill="none" aria-hidden="true">
+  <defs>
+    <g id="eye-capsule">
+      <ellipse cx="166" cy="119" rx="6.3" ry="3.6" fill="#edf5ff"/>
+      <path d="M161 119.3h10m-7.6-2.8v5.3m4.3-5.3v5.3" stroke-width=".75"/>
+    </g>
+    <path id="eye-spoke" d="M167.3 201.5 166 128m-3.1 72.5L150 129.5" stroke-width="1.1"/>
+    <g id="pointed-window">
+      <path d="M0 17V6c0-2.3 2.1-4.5 4-6 1.9 1.5 4 3.7 4 6v11ZM4 3.4v13.4M.2 8h7.6" fill="#edf5ff"/>
+    </g>
+    <g id="tall-window">
+      <path d="M0 22V7C0 4.2 2.7 1.7 5 0c2.3 1.7 5 4.2 5 7v15Zm5-17.8V22M.2 10h9.6M.2 16h9.6" fill="#edf5ff"/>
+    </g>
+    <path id="pinnacle" d="M-4 17V8L0 0l4 8v9M-4 9h8M0 4.5v12.4" fill="#edf5ff"/>
+    <g id="stone-bay">
+      <path d="M0 0v58m0-44h14m0-14v58M2 58h10" stroke-width="1"/>
+      <use href="#pointed-window" x="3" y="6"/>
+      <use href="#tall-window" x="2" y="29"/>
+    </g>
+    <path id="clock-tick" d="M726 121.8v1.6" stroke-width=".9"/>
+    <g id="bridge-lamp">
+      <path d="M0 1v23m-3 0h6m-5-4h4M0 1h-7m7 0h7m-7 1.1-2.3-4.6h4.6L0 2Zm-7 0-2.1-4.4h4.2L-7 2Zm14 0L4.9-2.4h4.2L7 2ZM0-2.4v-2.4" fill="#edf5ff"/>
+    </g>
+  </defs>
+
+  <g stroke="#608AC4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Broken cloud contours keep the sky open behind the portrait. -->
+    <g opacity=".53" stroke-width="1.25">
+      <path d="M13 117h52m-43 0c.8-5.7 6-8.7 12.2-7.8 2.2-5.6 8.2-9.1 14.6-8.1 6 .9 9.1 4.5 10.5 9 5.6-1.8 12 .4 14.7 4.9h11"/>
+      <path d="M32 123h23m49-23h19m-17 0c2.1-4.6 7-6.6 11.2-5.6 4.1.9 6.2 3.1 7.6 5.6h13"/>
+      <path d="M235 95h40m-29 0c1.6-6.3 7.5-9.6 13.9-8 3-5.8 8.9-8 15.5-6.9 5.4.9 10.1 4.5 11.7 9.6 5.5-.6 9.8 1.6 12.6 5.3h14"/>
+      <path d="M791 119h64m-54 0c1.9-4.9 6.9-7.5 12.7-6.5 3-7.2 9-11.4 16.4-11.2 8.5.4 14.2 5.3 16.1 11.4 6.1-1.3 12.5 1.6 14.5 6.3h18m-54 7h25"/>
+      <path d="M872 146h27m-20 0a8 8 0 0 1 14 0"/>
+    </g>
+
+    <!-- North and south bank outlines. -->
+    <g stroke-width="1.25">
+      <path d="M4 286h240m-237-8h62m-59-1v-15h10v-11l9-7 10 7v9h9v-19l5-5h16l6 5v37H10Z" fill="#edf5ff"/>
+      <path d="M8 262h13m8-18v-5m-4 17h8m-8 8h8m-8 7h8m13-27h31m-28 10v-6h5v6m4 0v-6h5v6m-14 10v-6h5v6m4 0v-6h5v6m-14 11v-6h5v6m4 0v-6h5v6"/>
+      <path d="M54 278v-7h5v7m17-22h9m-9 11h9m-9 11h10m-5-28v-7l5-3 5 3v36m-1-18h7v19m-22-2h24v8"/>
+      <path d="M201 287v-13h6v-11l10-6 9 6v8h10v16m-22-23v5m6-5v5m-11 7h15m-18 5h27m12-3v-15l9-7 11 7v22m-17-13h12m-13 7h14m7-3h17v9"/>
+      <path d="M890 287v-32h10v-9l6-6 6 6v32h6m-30-19h27m-16 6h8m-8 7h8m-8 7h8m-20 7h33"/>
+    </g>
+
+    <!-- London Eye, its tension cables and steel A-frame. -->
+    <g>
+      <circle cx="169" cy="210" r="82.5" opacity=".4" stroke-width="1.1"/>
+      <circle cx="166" cy="207" r="81.7"/>
+      <circle cx="166" cy="207" r="77.6" stroke-width="1"/>
+      <g opacity=".72">
+        <use href="#eye-spoke"/>
+        <use href="#eye-spoke" transform="rotate(22.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(45 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(67.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(90 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(112.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(135 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(157.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(180 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(202.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(225 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(247.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(270 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(292.5 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(315 166 207)"/>
+        <use href="#eye-spoke" transform="rotate(337.5 166 207)"/>
+      </g>
+      <g>
+        <use href="#eye-capsule"/>
+        <use href="#eye-capsule" transform="rotate(22.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(45 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(67.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(90 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(112.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(135 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(157.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(180 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(202.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(225 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(247.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(270 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(292.5 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(315 166 207)"/>
+        <use href="#eye-capsule" transform="rotate(337.5 166 207)"/>
+      </g>
+      <path d="M165.4 209.5 122 292.8h8.2l39.2-82m-4.7-.5 24.2 82.5h7.8l-27-83.9" fill="#edf5ff"/>
+      <path d="M137 274h45m-40-10.8h36m-30-10.9h26m-21.7-10h19.6" stroke-width="1.05"/>
+      <path d="M119 293h15m52 0h14m-34.1-83.3-8.7 82.5" stroke-width="1.35"/>
+      <circle cx="166" cy="207" r="6.2" fill="#edf5ff"/>
+      <circle cx="166" cy="207" r="2.65" stroke-width="1"/>
+    </g>
+
+    <!-- The vertical pencil marks picked out on the Palace of Westminster. -->
+    <g>
+      <path d="M633 292v-59h11v-12h6v-7l4-7 4 7v7h5v-8h21v-9h24v-7h30v12h20v-11h8v-9l5-10 5 10v9h8v7h26v-5h16v-5h20v-10h37v13h6v13h9v81Z" fill="#edf5ff" opacity=".78"/>
+      <path d="M635 237h74m-70-9h70m-45-11h45m38 6h150m-146-8h137m-54-7h17m31 0h8m-187 49h197m-196 5.4h196m-198 26.6h198"/>
+      <path d="M638 226v-13l4-7 4 7v13m10-5v-9l4-6 4 6v9m14-9v-9l4-6 4 6v9m14-7v-9l4-6 4 6v9" fill="#edf5ff"/>
+      <path d="M752 215v-12l3.8-8 4.2 8v12m18-12v-7l3.7-7 4.3 7v8m22 7v-10l4-7 4 7v10m14-8v-10l4-7 4 7v10" fill="#edf5ff"/>
+      <use href="#stone-bay" x="641" y="232"/>
+      <use href="#stone-bay" x="656" y="232"/>
+      <use href="#stone-bay" x="671" y="232"/>
+      <use href="#stone-bay" x="686" y="232"/>
+      <use href="#stone-bay" x="748" y="232"/>
+      <use href="#stone-bay" x="763" y="232"/>
+      <use href="#stone-bay" x="778" y="232"/>
+      <use href="#stone-bay" x="793" y="232"/>
+      <use href="#stone-bay" x="808" y="232"/>
+      <use href="#stone-bay" x="823" y="232"/>
+      <use href="#stone-bay" x="838" y="232"/>
+      <use href="#stone-bay" x="853" y="232"/>
+      <use href="#stone-bay" x="868" y="232"/>
+      <use href="#stone-bay" x="883" y="232"/>
+      <path d="M662 215v14m8-14v14m9-14v14m9-19v19m9-19v19m59-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7m8-7v7" stroke-width=".9" opacity=".75"/>
+      <path d="M849 217v-28h4v-6h29v6h4v28m-37-23h37m-36 7h35m-34 10h34" fill="#edf5ff"/>
+      <use href="#pinnacle" transform="translate(853 173) scale(.74)"/>
+      <use href="#pinnacle" transform="translate(866 169) scale(.97)"/>
+      <use href="#pinnacle" transform="translate(881 173) scale(.74)"/>
+      <path d="M855 198v12m5-12v12m6-12v12m6-12v12m6-12v12m-116-6 9-13 10 13m-20 2h20m-17 1v7m7-8v8m7-7v7" stroke-width="1"/>
+      <path d="M647 290h51m56 0h143m-262 3h263" stroke-width="1.5"/>
+    </g>
+
+    <!-- Elizabeth Tower: spire, clock, masonry bands and lancet apertures. -->
+    <g>
+      <path d="M705 291V157l-2-5v-8l6-4v-28h-4v-6l6-4V81l8-12 4-15 3-18 3 18 4 15 8 12v21l6 4v6h-4v28l6 4v8l-2 5v134Z" fill="#edf5ff"/>
+      <path d="M726 36v-6m-6 43 6-27 6 27m-4-3v-9m-17 20h30m-29 4h28m-31 16h34m-39 5.5h44m-44 4.8h44m-39 30h34m-40 4.1h46m-45 7.2h44m-42 7.2h40m-42 104h44m-44 6h44m-45 15h46"/>
+      <path d="M713 100V91l3-5 3 5v9m4 0V90l3-5 3 5v10m4 0V91l3-5 3 5v9m-16-19v-5l3-4 3 4v5m-14 2-2-8-3 8m27 0 2-8 3 8" stroke-width="1.1"/>
+      <path d="M710 109V98l-2-5-2 5v8m36 3V98l2-5 2 5v8m-34 40v4m5-4v4m5-4v4m8-4v4m5-4v4m5-4v4m-27 12v102m26-102v102" stroke-width="1.05"/>
+      <path d="M714 112h24v29h-24Z" stroke-width="1.25"/>
+      <circle cx="726" cy="129.5" r="10.4"/>
+      <circle cx="726" cy="129.5" r="8.6" stroke-width="1"/>
+      <use href="#clock-tick"/>
+      <use href="#clock-tick" transform="rotate(30 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(60 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(90 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(120 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(150 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(180 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(210 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(240 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(270 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(300 726 129.5)"/>
+      <use href="#clock-tick" transform="rotate(330 726 129.5)"/>
+      <path d="m722.9 125.5 3.1 4 5.1-3.1" stroke-width="1.25"/>
+      <path d="M706 168h41m-40 25h39m-39 23h39m-39 25h39m-39 18h39m-40 18h40m-33 5h25" stroke-width=".85" opacity=".63"/>
+      <g stroke-width="1.1">
+        <use href="#tall-window" x="721" y="171"/>
+        <use href="#tall-window" x="721" y="220"/>
+        <use href="#pointed-window" x="722" y="195"/>
+        <path d="M707.8 174v14m2.7-14v14m31 0v-14m2.7 0v14m-35 10v11m33-11v11m-34 16h5m26 0h5m-36 8h5m26 0h5m-36 16v7m3-7v7m30-7v7m3-7v7m-23 7h10m-10 4.5h10m-10 5h10m-9 15v-5h8v5"/>
+      </g>
+      <path d="M699 291h54m-57 4h60"/>
+    </g>
+
+    <!-- Westminster Bridge deck and its shallow segmental arches. -->
+    <g>
+      <path d="M2 293C98 291 186 290 285 289h347c99 1 187 2 286 4v12c-100-2-189-3-286-4H285c-99 1-188 2-283 4Z" fill="#edf5ff"/>
+      <path d="M2 297c91-2 187-3 283-4h347c96 1 191 2 286 4m-914 4c96-1.5 187-2.7 281-3.7h347c98 1 186 2 284 3.7" stroke-width="1"/>
+      <use href="#bridge-lamp" transform="translate(48 267)"/>
+      <use href="#bridge-lamp" transform="translate(267 265)"/>
+      <use href="#bridge-lamp" transform="translate(660 266)"/>
+      <use href="#bridge-lamp" transform="translate(882 267)"/>
+      <path d="M8 305v21m112-23v21m113-22v21m112-22v21m112-21v21m112-21v21m112-20v21m113-20v21m113-19v21"/>
+      <path d="M12 325c11-14 29-19 52-19 24 0 41 5 52 18m8 0c11-13 30-19 52-19 23 0 41 5 53 18m8 0c11-13 29-19 52-19s41 6 52 18m8 0c12-13 30-19 52-19 23 0 41 6 52 19m8 0c12-13 30-19 53-19s41 6 52 19m8 0c12-12 30-18 52-18 23 0 41 6 53 19m8 0c11-13 29-18 52-18 22 0 41 6 52 19m8 0c11-13 29-18 53-18 23 0 41 5 52 19" stroke-width="1.7"/>
+      <path d="M13 329c11-14 29-20 51-20 23 0 41 6 51 19m10 0c12-14 30-20 51-20s40 6 51 19m11 0c12-13 29-19 51-19 22 0 40 6 50 18m11 0c12-13 30-19 51-19 22 0 39 6 51 19m10 0c12-13 30-19 52-19s39 6 50 19m11 0c12-12 30-18 51-18 22 0 40 6 51 19m11 0c11-13 29-19 51-19 21 0 39 6 51 20m10 0c11-13 29-19 52-19 22 0 39 6 51 20" stroke-width=".9" opacity=".77"/>
+      <path d="M8 322v12h6v-8m102-4v12h8v-12m105-1v13h8v-13m104-1v14h8v-14m104 0v14h8v-14m105 0v14h8v-14m105 1v13h8v-13m104 1v12h8v-12m105 0v12h6v-12" fill="#edf5ff"/>
+      <path d="M32 294v8m21-8v8m21-8v8m21-8v8m20-8v8m21-9v8m21-8v8m21-8v8m21-9v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-8v8m21-7v8m21-8v8m21-8v8" stroke-width=".85" opacity=".7"/>
+    </g>
+
+    <!-- Reflections and a few interruptions in the water's edge. -->
+    <g stroke-width="1.25" opacity=".58">
+      <path d="M4 340h33m13 4h36m9-7h27m4 13h46m18-13h31m15 7h64m12 7h28m23-13h46m15 7h23m22 4h53m17-11h26m16 8h63m17-7h35m14 13h39m13-7h49m13-8h49m11 10h27m9 6h20"/>
+      <path d="M15 351h22m30 4h19m130-3h31m26-14h14m94 15h26m196-1h34m86-13h27m20 14h16m48-13h23"/>
+    </g>
+  </g>
+</svg>
